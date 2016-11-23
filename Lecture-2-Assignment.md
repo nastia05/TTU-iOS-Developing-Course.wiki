@@ -1,5 +1,3 @@
-## Lecture 2 Assignment
-
 **Extend the TestApplication (form with Person) with the following**
 
 * Add additional field for entering the age (integer).
