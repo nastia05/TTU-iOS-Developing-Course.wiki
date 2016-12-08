@@ -1,5 +1,7 @@
 **Extend the TestApplication (form with Person) with the following**
 
+_Deadline: 19:00 10 Dec_
+
 * Add additional properties to a Person: age, phone number and email.
 
 * Add two additional fields for entering phone number and email.
