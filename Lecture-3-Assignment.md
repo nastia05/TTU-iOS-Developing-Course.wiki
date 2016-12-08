@@ -14,3 +14,5 @@ Make sure to implement user scenarios:
 
 Optional:
 - add button to regenerate the expression
+
+![Captcha app page ](https://github.com/nastia05/TTU-iOS-Developing-Course/blob/master/Lecture%203/Screen%20Shot%202016-12-07%20at%2021.26.25.png)
